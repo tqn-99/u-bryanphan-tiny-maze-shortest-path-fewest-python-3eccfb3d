@@ -1,0 +1,7 @@
+# Tiny Maze Shortest Path: Fewest Python Bytes Wins
+
+[![make.fun · u-bryanphan-tiny-maze-shortest-path-fewest-python-3eccfb3d](https://make.fun/badge/u-bryanphan-tiny-maze-shortest-path-fewest-python-3eccfb3d.svg)](https://make.fun/bounty/u-bryanphan-tiny-maze-shortest-path-fewest-python-3eccfb3d?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-tiny-maze-shortest-path-fewest-python-3eccfb3d)
+[![rank](https://make.fun/badge/u-bryanphan-tiny-maze-shortest-path-fewest-python-3eccfb3d/tqn-99/u-bryanphan-tiny-maze-shortest-path-fewest-python-3eccfb3d/rank.svg)](https://make.fun/bounty/u-bryanphan-tiny-maze-shortest-path-fewest-python-3eccfb3d/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-tiny-maze-shortest-path-fewest-python-3eccfb3d)
+[![reward](https://make.fun/badge/u-bryanphan-tiny-maze-shortest-path-fewest-python-3eccfb3d/tqn-99/u-bryanphan-tiny-maze-shortest-path-fewest-python-3eccfb3d/reward.svg)](https://make.fun/bounty/u-bryanphan-tiny-maze-shortest-path-fewest-python-3eccfb3d?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-tiny-maze-shortest-path-fewest-python-3eccfb3d)
+
+Kompetisi $2, 3 dibayar, deadline 17 Des 2026 08:00 WIB. `main.py` 422 byte: BFS empat arah grid rata, -1 bila tak tercapai. Contoh publik cocok (5, -1); 1.491 maze fuzz acak cocok dengan BFS referensi. Grid diratakan agar tetangga cukup dihitung dengan offset indeks, dan jarak disimpan langsung di antrean.
